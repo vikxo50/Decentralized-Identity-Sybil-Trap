@@ -1,0 +1,28 @@
+{
+  "name": "drosera-sybil-trap",
+  "version": "1.0.0",
+  "description": "A proof-of-concept Sybil attack detection trap using the Drosera Network.",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test"
+  },
+  "keywords": [
+    "drosera",
+    "sybil",
+    "attack",
+    "trap",
+    "ethereum",
+    "solidity",
+    "hardhat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.5"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

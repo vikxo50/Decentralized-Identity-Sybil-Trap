@@ -1,0 +1,21 @@
+# This is the configuration file for the Drosera trap.
+# It defines the contracts involved and the conditions for the trap's response.
+
+# The main contract is the one being protected by the trap.
+# Drosera will deploy this contract when you run `drosera deploy`.
+main_contract = "Airdrop.sol"
+
+[[trap]]
+# A descriptive name for the trap.
+name = "Sybil Cluster Detection"
+
+# The Solidity contract that implements the ITrap interface.
+trap_contract = "SybilTrap.sol"
+
+# The contract that contains the function to be called when the trap is triggered.
+response_contract = "SybilSlasher.sol"
+
+# The function to call on the response contract.
+# The parameters for this function are provided by the `shouldRespond`
+# method of the `trap_contract`.
+response_function = "slash(address[])"
